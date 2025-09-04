@@ -1,0 +1,137 @@
+{
+    "Organ": {
+        "brain_tissue_L1": {
+            "description": "Brain tissue level 1 classification",
+            "type": "category",
+            "values": [
+                "Cerebral Cortex",
+                "Limbic System",
+                "Brainstem",
+                "White Matter",
+                "Brain Vasculature"
+            ]
+        },
+        "brain_tissue_L2": {
+            "description": "Brain tissue level 2 classification",
+            "type": "category",
+            "values": [
+                "Frontal Lobe",
+                "Parietal Lobe",
+                "Temporal Lobe",
+                "Occipital Lobe",
+                "Basal Ganglia",
+                null
+            ]
+        },
+        "brain_tissue_L3": {
+            "description": "Brain tissue level 3 classification",
+            "type": "category",
+            "values": [
+                "Insular Cortex",
+                "(Dorsolateral) Prefrontal Cortex",
+                "Superior Frontal Gyrus",
+                "Motor Cortex",
+                "Superior Parietal Cortex",
+                "Posterior Cingulate Cortex",
+                "Angular Gyrus",
+                "Entorhinal Cortex",
+                "Middle Temporal Gyrus (Cortex)",
+                "Occipital Cortex",
+                "Primary Visual Cortex",
+                "Hippocampus",
+                "Anterior Thalamus",
+                "Caudate Nucleus",
+                "Putamen",
+                "Medial Globus Pallidus",
+                "Substantia Nigra",
+                "Midbrain",
+                "Locus Coeruleus",
+                "Medulla",
+                "Vagus Nerve",
+                null
+            ]
+        }
+    },
+
+    "Disease": {
+        "Neurodegenerative Disease": {
+            "description": "Neurodegenerative disease classification",
+            "type": "category",
+            "values": [
+                "Alzheimer's Disease", "AD",
+                "Parkinson's Disease", "PD",
+                "Huntington's Disease", "HD",
+                "Frontotemporal Dementia", "FTD",
+                "Dementia with Lewy Bodies", "DLB",
+                "Multiple System Atrophy", "MSA",
+                "Progressive Supranuclear Palsy", "PSP",
+                "Amyotrophic Lateral Sclerosis", "ALS",
+                "Spinal Muscular Atrophy", "SMA",
+                "Genetic Prion Disease", "GPD"
+            ]
+        },
+        "Psychiatric Disorder": {
+            "description": "Psychiatric disorder classification",
+            "type": "category",
+            "values": [
+                "Major Depressive Disorder", "MDD",
+                "Bipolar Disorder", "BD",
+                "Disruptive Mood Dysregulation Disorder", "DMDD",
+                "Generalized Anxiety Disorder", "GAD",
+                "Panic Disorder",
+                "Social Anxiety Disorder", "SAD",
+                "Specific Phobia",
+                "Seperation Anxiety Disorder",
+                "Schizophrenia", "SCZ",
+                "Schizoaffective Disorder",
+                "Brief Psychotic Disorder",
+                "Delusional Disorder",
+                "Obsessive-Compulsive Disorder", "OCD",
+                "Hoarding Disorder",
+                "Post-Traumatic Stress Disorder", "PTSD",
+                "Autism Spectrum Disorder", "ASD",
+                "Anorexia Nervosa", "AN",
+                "Bulimia Nervosa", "BN",
+                "Binge Eating Disorder", "BED",
+                "Pica",
+                "Opiate Dependence",
+                "Alcohol Use Disorder", "AUD",
+                "Gambling Disorder",
+                "Gaming Disorder"
+            ]
+        },
+        "Neurodevelopmental Disorder": {
+            "description": "Neurodevelopmental disorder classification",
+            "type": "category",
+            "values": [
+                "Autism Spectrum Disorder", "ASD",
+                "Attention Deficit Hyperactivity Disorder", "ADHD",
+                "Tourette Syndrome",
+                "Intellectual Disability",
+                "Delevopmental Dyslexia"
+            ]
+        },
+        "Others": {
+            "description": "Other disease classification",
+            "type": "category",
+            "values": [
+                "Epilepsy",
+                "Idiopathic Epilepsy",
+                "Symptomatic Epilepsy",
+                "Epileptic Syndromes",
+                "Niemann-Pick Disease",
+                "Mitochondrial Disease",
+                "Gaucher Disease",
+                "Multiple Sclerosis", "MS",
+                "Stroke",
+                "Transient Ischemic Attack", "TIA",
+                "Cerebral Aneurysm",
+                "Vascular Dementia",
+                "Cerebral Amyloid Angiopathy", "CAA",
+                "Aging",
+                "Normal"
+            ]
+        }
+
+    }
+}
